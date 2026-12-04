@@ -1,15 +1,15 @@
 {
   "ok": true,
   "model": "deepseek/deepseek-v3.2",
-  "at": "2026-12-03T02:27:40.241Z",
-  "nonce": "9c8daa0b86b514a73a54a600cbd8e2d258608b10f33414b5460c28dc612d037b",
+  "at": "2026-12-04T04:24:55.758Z",
+  "nonce": "a16279bbef26ac8ce9a8dfb0add476523fe716eca6c18f1519388f826d13eb45",
   "gateway": {
     "signing_address": "0xb98a789cdc4817275f5155593ba73ef2a957e779",
     "signing_algo": "ecdsa",
     "tdx_status": "UpToDate",
     "binds_address": true,
     "binds_nonce": true,
-    "compose_sha256": "9798eb0eb1d32ab8500c922eccd4cd4871e03b9f0fa903353ed10df476249143",
+    "compose_sha256": "9be55a2dc41b9cb68343e400d4a2daafa411614ba0a0e00abafd5ad9c59863b0",
     "compose_matches": true,
     "gpu": null,
     "ok": true
@@ -17,11 +17,11 @@
   "models": [
     {
       "provider": "chutes",
-      "instance_id": "b32c52d9-60fe-4c13-b002-42da7eb2745d",
+      "instance_id": "ed3b9cc1-8243-4141-9d83-87994a5e7a57",
       "tdx_status": "UpToDate",
       "binds_nonce": true,
       "binds_cert": true,
-      "measurement": "8xh200 [10.2.1, numa-188c-1128g-nvsw-node1] v1.4.1",
+      "measurement": "8xh200 [10.2.1, numa-188c-1128g-nvsw-node1] v1.5.0",
       "gpus": 8,
       "gpu": {
         "ok": true,
