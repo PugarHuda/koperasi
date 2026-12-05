@@ -1,8 +1,8 @@
 {
   "ok": true,
   "model": "deepseek/deepseek-v3.2",
-  "at": "2026-12-04T04:24:55.758Z",
-  "nonce": "a16279bbef26ac8ce9a8dfb0add476523fe716eca6c18f1519388f826d13eb45",
+  "at": "2026-12-05T12:04:10.391Z",
+  "nonce": "1ce270896020bdf9ba9f939c6753126dfa46ea8a5b312089b79462f2437cc97a",
   "gateway": {
     "signing_address": "0xb98a789cdc4817275f5155593ba73ef2a957e779",
     "signing_algo": "ecdsa",
@@ -17,11 +17,11 @@
   "models": [
     {
       "provider": "chutes",
-      "instance_id": "ed3b9cc1-8243-4141-9d83-87994a5e7a57",
+      "instance_id": "d797cdff-95eb-4cea-8ba9-11284e46faf2",
       "tdx_status": "UpToDate",
       "binds_nonce": true,
       "binds_cert": true,
-      "measurement": "8xh200 [10.2.1, numa-188c-1128g-nvsw-node1] v1.5.0",
+      "measurement": "8xh200 [10.2.1, numa-124c-1128g-nvsw-node1] v1.4.1",
       "gpus": 8,
       "gpu": {
         "ok": true,
