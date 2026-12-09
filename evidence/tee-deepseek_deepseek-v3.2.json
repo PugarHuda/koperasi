@@ -1,8 +1,8 @@
 {
   "ok": true,
   "model": "deepseek/deepseek-v3.2",
-  "at": "2026-12-08T14:33:03.937Z",
-  "nonce": "845f8bea7b79939217f30e1384d4363002c8c7d22210f779cc2fd379dcb7c415",
+  "at": "2026-12-09T16:52:37.990Z",
+  "nonce": "f6cb25dd8188e44057a96abb796747de73589cb9378badd013d7856d88951016",
   "gateway": {
     "signing_address": "0xb98a789cdc4817275f5155593ba73ef2a957e779",
     "signing_algo": "ecdsa",
@@ -17,7 +17,7 @@
   "models": [
     {
       "provider": "chutes",
-      "instance_id": "f25ea483-6276-45ae-8195-563c87040124",
+      "instance_id": "96560b64-cdc8-48f2-9922-2f339b5ac993",
       "tdx_status": "UpToDate",
       "binds_nonce": true,
       "binds_cert": true,
