@@ -1,35 +1,7 @@
 {
-  "ok": true,
+  "ok": false,
   "model": "deepseek/deepseek-v3.2",
-  "at": "2026-12-10T18:23:10.411Z",
-  "nonce": "6e59e26d6163c6a9709788ab709cf0223bb4dea5f62e4628435da2194c596fee",
-  "gateway": {
-    "signing_address": "0xb98a789cdc4817275f5155593ba73ef2a957e779",
-    "signing_algo": "ecdsa",
-    "tdx_status": "UpToDate",
-    "binds_address": true,
-    "binds_nonce": true,
-    "compose_sha256": "2640b4afcba92334e554590fa5c282f94fa763736e41ec9d7083fc731ec851ad",
-    "compose_matches": true,
-    "gpu": null,
-    "ok": true
-  },
-  "models": [
-    {
-      "provider": "chutes",
-      "instance_id": "72197375-67be-47c1-a0d0-3345caac2cdc",
-      "tdx_status": "UpToDate",
-      "binds_nonce": true,
-      "binds_cert": true,
-      "measurement": "8xh200 [10.2.1, numa-124c-1128g-nvsw-node1] v1.5.0",
-      "gpus": 8,
-      "gpu": {
-        "ok": true,
-        "verdict": true,
-        "nonceMatches": true
-      },
-      "ok": true
-    }
-  ],
-  "reason": null
+  "at": "2026-12-11T19:42:19.720Z",
+  "nonce": "57dfa86ec4107143455ec0402b65e288885a1d20e2bf9260f0bd46db5ab132f8",
+  "reason": "https://cloud-api.near.ai/v1/attestation/report 503: {\"error\":{\"message\":\"Provider error: Failed to fetch attestation report: Failed to fetch attestation report: resolve chute_id: model 'deepseek-ai/DeepSeek-V3.2-TEE' not found in Chutes /v1/models (no "
 }
