@@ -1,7 +1,7 @@
 {
   "ok": false,
   "model": "deepseek/deepseek-v3.2",
-  "at": "2026-12-16T14:29:02.391Z",
-  "nonce": "bb0a45c1a0af94d5c8bad94067e10c41be6d689f572205a5ecdd14ffdffeaa12",
+  "at": "2026-12-17T09:57:27.052Z",
+  "nonce": "97bc8c894273fc431df3a0c55333a5d2af7041e340891f02945bde15651a021e",
   "reason": "https://cloud-api.near.ai/v1/attestation/report 503: {\"error\":{\"message\":\"Provider error: Failed to fetch attestation report: Failed to fetch attestation report: resolve chute_id: model 'deepseek-ai/DeepSeek-V3.2-TEE' not found in Chutes /v1/models (no "
 }
