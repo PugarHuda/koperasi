@@ -1,7 +1,7 @@
 {
   "ok": false,
   "model": "deepseek/deepseek-v3.2",
-  "at": "2026-12-31T11:06:28.934Z",
-  "nonce": "c724c295c9f7358de59c3098b87340b769cf82b325da09dd9f2fc9d6f3362a94",
+  "at": "2027-01-01T11:13:14.084Z",
+  "nonce": "eb0f9fd20f8d0dacd6834c631c8786b31ec7b2bd4e70cede84ac52f35257dabe",
   "reason": "https://cloud-api.near.ai/v1/attestation/report 400: {\"error\":{\"message\":\"Model 'deepseek/deepseek-v3.2' not found. It's not a valid model name or alias.\",\"type\":\"invalid_request_error\",\"param\":\"model\",\"code\":null}}"
 }
